@@ -1,32 +1,47 @@
-import {Link} from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
     return(
-        <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm rounded-bottom"  >
+        <nav className="navbar navbar-expand-lg navbar-custom shadow-sm">
             <div className="container">
-                <Link className={"title navbar-brand fw-bold fs-4 text-primary "} to={"/"} >My Blog</Link>
-                <ul className="navbar-nav flex-row ms-auto gap-3 fs-5">
-                    <li className="nav-item ">
-                        <Link className="nav-link " to={"/"}>Home</Link>
-                    </li>
+                <Link className="navbar-brand brand-custom" to="/">
+                    My Blog
+                </Link>
 
-                    <li className="nav-item">
-                        <Link className="nav-link" to={"/posts"}>Posts</Link>
-                    </li>
+                <button
+                    className="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span className="navbar-toggler-icon"></span>
+                </button>
 
-                    <li className="nav-item">
-                        <Link className="nav-link" to={"/about"}>About</Link>
-                    </li>
-                    <li className="nav-item">
-                        <Link className="nav-link" to={"/contact"}>Contact</Link>
-                    </li>
+                <div className="collapse navbar-collapse" id="navbarNav">
+                    <ul className="navbar-nav ms-auto gap-lg-3">
+                        <li className="nav-item">
+                            <Link className="nav-link nav-link-custom" to="/">Home</Link>
+                        </li>
 
+                        <li className="nav-item">
+                            <Link className="nav-link nav-link-custom" to="/posts">Posts</Link>
+                        </li>
 
-                </ul>
+                        <li className="nav-item">
+                            <Link className="nav-link nav-link-custom" to="/about">About</Link>
+                        </li>
 
+                        <li className="nav-item">
+                            <Link className="nav-link nav-link-custom" to="/contact">Contact</Link>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </nav>
-
     )
 }
-export default Navbar
+
+export default Navbar;

@@ -1,0 +1,122 @@
+
+.navbar-custom {
+    background: var(--bg-white) !important;
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 0;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.navbar-custom .container {
+    padding: 0 1.5rem;
+}
+
+/* Brand Styling */
+.brand-custom {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.75rem !important;
+    font-weight: 900 !important;
+    color: var(--primary-dark) !important;
+    letter-spacing: -0.02em;
+    transition: var(--transition);
+}
+
+.brand-custom:hover {
+    color: var(--accent) !important;
+}
+
+/* Nav Links */
+.nav-link-custom {
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    color: var(--text-dark) !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 8px;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-link-custom::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: var(--transition);
+}
+
+.nav-link-custom:hover {
+    color: var(--accent) !important;
+    background: rgba(231, 76, 60, 0.05);
+}
+
+.nav-link-custom:hover::after {
+    width: 70%;
+}
+
+.nav-link-custom.active {
+    color: var(--accent) !important;
+    background: rgba(231, 76, 60, 0.08);
+}
+
+/* Navbar Toggler */
+.navbar-toggler {
+    border: 2px solid var(--border) !important;
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.navbar-toggler:hover {
+    border-color: var(--accent) !important;
+    background: rgba(231, 76, 60, 0.05);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.15) !important;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%232c3e50' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 991.98px) {
+    .navbar-custom {
+        padding: 0.75rem 0;
+    }
+
+    .navbar-collapse {
+        margin-top: 1rem;
+        padding: 1rem;
+        background: var(--bg-light);
+        border-radius: 12px;
+        border: 1px solid var(--border);
+    }
+
+    .nav-link-custom {
+        margin: 0.25rem 0;
+        padding: 0.75rem 1rem !important;
+    }
+
+    .navbar-nav {
+        gap: 0 !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .brand-custom {
+        font-size: 1.5rem !important;
+    }
+
+    .navbar-custom .container {
+        padding: 0 1rem;
+    }
+}
+
+/* Smooth scroll for the whole page */
+html {
+    scroll-behavior: smooth;
+}

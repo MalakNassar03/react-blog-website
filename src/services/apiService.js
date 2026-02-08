@@ -13,7 +13,7 @@ const apiService = {
         }
     },
 
-    getPosrById: async (id)=>{
+    getPostById: async (id)=>{
         try{
             const response=await axios.get(`${API_BASE_URL}/posts/${id}`);
             return response.data;

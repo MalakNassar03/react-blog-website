@@ -16,7 +16,7 @@ const CreatePostForm = ({onPostCreated}) => {
         setSubmited(true);
         try{
             const newPost={
-                title,
+                tittle,
                 body,
                 userId:1// for demo purpose
             }
